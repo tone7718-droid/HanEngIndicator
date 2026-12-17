@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+artifacts/
+*.user
+
+# Rider/VS
+.vs/
+.idea/
+
+# Test results
+TestResults/
+*.trx
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Releases are published as GitHub Release assets, not committed binaries.
+dist/
+dist.previous-*/
